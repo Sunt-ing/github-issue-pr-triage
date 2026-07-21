@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Issue PR Triage"
+  short_description: "Find linked PRs and duplicates before working an issue."
+  default_prompt: "Triage this GitHub issue for related PRs, linked issues, duplicates, and whether it is safe to work on."
